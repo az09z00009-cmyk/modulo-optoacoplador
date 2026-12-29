@@ -1,0 +1,16 @@
+# kicad backup and cache 
+*.bat 
+*.tmp
+*.lck
+*-backups/
+fp-info-cache 
+
+# Preferencias locales de vista (opcional)
+*.kicad_prl 
+
+# Carpeta de historial local de VS Code
+.history/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
